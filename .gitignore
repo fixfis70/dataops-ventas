@@ -13,3 +13,6 @@ venv/
 .vscode/
 .idea/
 *.log
+
+# Reportes generados por las pruebas
+reportes/

@@ -1,4 +1,3 @@
-# El proyecto usa solo la libreria estandar de Python (csv, os, sqlite3),
-# por lo que no hay dependencias externas obligatorias.
-# Si agregas paquetes de terceros, listalos aqui, por ejemplo:
-# pandas==2.2.3
+# El proyecto usa solo la libreria estandar de Python (csv, os, sqlite3).
+# pytest se usa en la etapa de pruebas del pipeline.
+pytest>=8.0
