@@ -1,0 +1,15 @@
+# Salidas generadas por el ETL
+salida/
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Entorno / IDE
+.vscode/
+.idea/
+*.log
